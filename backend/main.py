@@ -36,9 +36,8 @@ async def lifespan(_: FastAPI):
 
 
 app = FastAPI(
-    title="Poultry Disease Detection & Veterinary Support API",
-    description=("AI-assisted poultry health decision-support with veterinary human-in-the-loop review. "
-                 "**AI predictions are not diagnoses and AI care suggestions are not prescriptions.**"),
+    title="PoultryDx AI",
+    description="AI-Assisted Poultry Health Management and Veterinary Support System",
     version="1.0.0", lifespan=lifespan)
 
 app.add_middleware(CORSMiddleware, allow_origins=["http://127.0.0.1:8501", "http://localhost:8501"],
