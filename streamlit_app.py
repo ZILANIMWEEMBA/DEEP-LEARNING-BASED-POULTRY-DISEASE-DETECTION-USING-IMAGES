@@ -1,6 +1,7 @@
+cat > streamlit_app.py << 'EOF'
 """Streamlit Community Cloud entry point.
 
-#Starts the FastAPI backend in a background thread inside this same process
+Starts the FastAPI backend in a background thread inside this same process
 (only once per server), waits until it is healthy, then runs the normal
 Streamlit frontend. Locally you can still run backend and frontend separately.
 """
@@ -19,8 +20,8 @@ sys.path.insert(0, str(ROOT))
 os.chdir(ROOT)
 os.environ.setdefault("API_BASE_URL", "http://127.0.0.1:8000")
 
-## Streamlit Cloud "Secrets" are exposed as environment variables; make sure the
-## three we need are set before the backend reads its settings.
+# Streamlit Cloud "Secrets" are exposed as environment variables; make sure the
+# three we need are set before the backend reads its settings.
 for key in ("SECRET_KEY", "ADMIN_EMAIL", "ADMIN_PASSWORD"):
     if key not in os.environ and key in st.secrets:
         os.environ[key] = str(st.secrets[key])
@@ -50,3 +51,4 @@ if not start_backend():
     st.stop()
 
 runpy.run_path(str(ROOT / "frontend" / "app.py"), run_name="__main__")
+EOF

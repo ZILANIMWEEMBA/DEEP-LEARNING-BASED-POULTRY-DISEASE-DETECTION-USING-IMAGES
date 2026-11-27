@@ -1,65 +1,65 @@
 {
-  "accuracy": 0.25,
+  "accuracy": 0.9558067831449126,
   "macro": {
-    "precision": 0.22916666666666666,
-    "recall": 0.25,
-    "f1": 0.2375
+    "precision": 0.916894973683868,
+    "recall": 0.9322110396620544,
+    "f1": 0.9240156468868266
   },
   "weighted": {
-    "precision": 0.22916666666666666,
-    "recall": 0.25,
-    "f1": 0.2375
+    "precision": 0.9572617046646225,
+    "recall": 0.9558067831449126,
+    "f1": 0.9563895558678106
   },
   "per_class": {
     "Healthy": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "support": 4
+      "precision": 0.948220064724919,
+      "recall": 0.9512987012987013,
+      "f1": 0.9497568881685575,
+      "support": 308
     },
     "Coccidiosis": {
-      "precision": 0.16666666666666666,
-      "recall": 0.25,
-      "f1": 0.2,
-      "support": 4
+      "precision": 0.996551724137931,
+      "recall": 0.9796610169491525,
+      "f1": 0.9880341880341881,
+      "support": 295
     },
     "Newcastle Disease": {
-      "precision": 0.75,
-      "recall": 0.75,
-      "f1": 0.75,
-      "support": 4
+      "precision": 0.7580645161290323,
+      "recall": 0.8392857142857143,
+      "f1": 0.7966101694915254,
+      "support": 56
     },
     "Salmonella": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "support": 4
+      "precision": 0.9647435897435898,
+      "recall": 0.9585987261146497,
+      "f1": 0.9616613418530351,
+      "support": 314
     }
   },
   "confusion_matrix": [
     [
+      293,
       0,
-      3,
-      1,
-      0
-    ],
-    [
-      3,
-      1,
-      0,
-      0
-    ],
-    [
-      1,
-      0,
-      3,
-      0
+      7,
+      8
     ],
     [
       2,
-      2,
-      0,
+      289,
+      4,
       0
+    ],
+    [
+      6,
+      0,
+      47,
+      3
+    ],
+    [
+      8,
+      1,
+      4,
+      301
     ]
   ],
   "class_order": [
@@ -68,5 +68,5 @@
     "Newcastle Disease",
     "Salmonella"
   ],
-  "test_samples": 16
+  "test_samples": 973
 }
