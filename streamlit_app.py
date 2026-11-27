@@ -1,4 +1,3 @@
-cat > streamlit_app.py << 'EOF'
 """Streamlit Community Cloud entry point.
 
 Starts the FastAPI backend in a background thread inside this same process
@@ -51,4 +50,3 @@ if not start_backend():
     st.stop()
 
 runpy.run_path(str(ROOT / "frontend" / "app.py"), run_name="__main__")
-EOF
